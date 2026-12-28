@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0",
-  "build_number": 2,
+  "version": "1.0.0",
+  "build_number": 1,
   "min_supported_version": "1.0.0",
   "force_update": false,
   "release_notes": "الإصدار الأول من تطبيق رفيق.",
-  "android_url": "https://github.com/MMF-Apps/rafiq-releases/releases/latest",
-  "windows_url": "https://github.com/MMF-Apps/rafiq-releases/releases/latest"
+  "android_url": "https://github.com/MMF-Apps/rafiq-releases/releases/latest/download/Rafiq-v1.0.0.apk",
+  "windows_url": "https://github.com/MMF-Apps/rafiq-releases/releases/latest/download/Rafiq_Setup_v1.0.0.exe"
 }
