@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>سياسة الخصوصية | Privacy Policy — رفيق (Rafiq)</title>
+  <title>Privacy Policy — Rafiq (رفيق)</title>
   <style>
     :root {
       --bg: #0b1a16;
@@ -11,7 +11,7 @@
       --gold: #d4af37;
       --text: #e8f1ee;
       --muted: #a6bdb6;
-      --border: rgba(212, 175, 55, 0.25);
+      --border: rgba(212, 175, 55, 0.28);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -22,80 +22,460 @@
       padding: 24px 16px;
     }
     .container {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 28px 24px;
     }
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.95rem;
+      outline: none;
+      cursor: pointer;
+    }
+    select:focus { border-color: var(--gold); }
     h1 { color: var(--gold); font-size: 1.6rem; margin-bottom: 6px; }
-    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
     h2 { color: var(--gold); font-size: 1.15rem; margin: 22px 0 8px; }
     p, li { color: var(--text); font-size: 0.96rem; margin-bottom: 8px; }
-    ul { padding-right: 20px; padding-left: 20px; }
-    hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
-    .en { direction: ltr; text-align: left; }
-    .footer { color: var(--muted); font-size: 0.85rem; margin-top: 24px; text-align: center; }
+    ul { padding-inline-start: 22px; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
   </style>
 </head>
 <body>
   <div class="container">
-    <!-- Arabic Section -->
-    <h1>سياسة الخصوصية — تطبيق رفيق (Rafiq)</h1>
-    <p class="meta">المطور: MMF Apps | معرف الحزمة: com.mmfapps.rafiq | آخر تحديث: ديسمبر 2026</p>
-
-    <p>نحن في <strong>MMF Apps</strong> نحترم خصوصيتك بالكامل. توضح هذه الصفحة كيفية تعامل تطبيق <strong>رفيق (Rafiq)</strong> مع بياناتك وأذونات جهازك.</p>
-
-    <h2>1. بدون حسابات، بدون إعلانات، بدون تتبع</h2>
-    <ul>
-      <li>لا يتطلب التطبيق إنشاء حساب أو تسجيل دخول.</li>
-      <li>لا يحتوي التطبيق على أي إعلانات أو شبكات إعلانية.</li>
-      <li>لا يستخدم التطبيق أي أدوات تحليلات أو تتبع خارجية (مثل Firebase Analytics أو AdMob).</li>
-    </ul>
-
-    <h2>2. الموقع الجغرافي (Location)</h2>
-    <p>يُستخدم إذن الموقع الجغرافي (التقريبي أو الدقيق) عند الطلب فقط لحساب مواقيت الصلاة، واتجاه القبلة، وعرض المساجد القريبة والطقس. يتم إرسال الإحداثيات بشكل مؤقت (Ephemeral) إلى خدمات خارجية مثل Open-Meteo وOpenStreetMap / Nominatim / Overpass لجلب البيانات المطلوبة فقط، ولا يتم تخزينها على أي خوادم خاصة بالمطور.</p>
-
-    <h2>3. الميكروفون (Microphone)</h2>
-    <p>يُستخدم إذن <code>RECORD_AUDIO</code> حصرياً عند ضغط المستخدم على ميزة البحث الصوتي عبر خدمة التعرف على الصوت في نظام أندرويد (SpeechRecognizer). لا يقوم التطبيق بتسجيل أو تخزين أي مقاطع صوتية.</p>
-
-    <h2>4. الإشعارات والمنبهات الدقيقة</h2>
-    <p>تُستخدم أذونات الإشعارات و<code>SCHEDULE_EXACT_ALARM</code> محلياً على جهازك فقط لتشغيل الأذان وتنبيهات الصلاة والأذكار والورد اليومي في وقتها بدقة، مع إعادة جدولتها تلقائياً بعد إعادة تشغيل الهاتف.</p>
-
-    <h2>5. التواصل</h2>
-    <p>لأي استفسار بخصوص سياسة الخصوصية، يمكنك زيارة موقع المطور: <strong>mmf-apps-97o.pages.dev</strong></p>
-
-    <hr />
-
-    <!-- English Section -->
-    <div class="en">
-      <h1>Privacy Policy — Rafiq</h1>
-      <p class="meta">Developer: MMF Apps | Package: com.mmfapps.rafiq | Last updated: December 2026</p>
-
-      <p><strong>MMF Apps</strong> respects your privacy. This policy explains how <strong>Rafiq</strong> handles device permissions and data.</p>
-
-      <h2>1. No Accounts, No Ads, No Tracking</h2>
-      <ul>
-        <li>Rafiq does not require user registration or login.</li>
-        <li>The app contains zero advertisements.</li>
-        <li>The app does not use third-party analytics, crash-reporting, or tracking SDKs.</li>
-      </ul>
-
-      <h2>2. Location Permission</h2>
-      <p>Approximate and precise location permissions are used strictly on demand to calculate accurate prayer times, Qibla direction, nearby mosques, and local weather. Coordinates are transmitted ephemerally over HTTPS to third-party APIs (such as Open-Meteo and OpenStreetMap/Nominatim/Overpass) solely to return requested data and are never stored on developer servers.</p>
-
-      <h2>3. Microphone (RECORD_AUDIO)</h2>
-      <p>Used solely when you tap voice search via Android's built-in <code>SpeechRecognizer</code>. Rafiq does not record or store audio.</p>
-
-      <h2>4. Notifications &amp; Exact Alarms</h2>
-      <p>Notification and <code>SCHEDULE_EXACT_ALARM</code> permissions operate locally on your device to deliver timely Adhan alerts, daily Wird, and Athkar reminders, including automatic rescheduling after device reboot.</p>
-
-      <h2>5. Contact</h2>
-      <p>For privacy inquiries, visit: <strong>mmf-apps-97o.pages.dev</strong></p>
+    <div class="toolbar">
+      <div class="brand">Rafiq • MMF Apps</div>
+      <select id="langSelect" aria-label="Language"></select>
     </div>
-
+    <main id="content"></main>
     <div class="footer">MMF Apps Studio &bull; Rafiq (com.mmfapps.rafiq)</div>
   </div>
+
+  <script>
+    const DATA = {
+      ar: {
+        name: "العربية (Arabic)", dir: "rtl",
+        title: "سياسة الخصوصية — تطبيق رفيق (Rafiq)",
+        meta: "المطور: MMF Apps | معرف الحزمة: com.mmfapps.rafiq | آخر تحديث: ديسمبر 2026",
+        intro: "نحن في MMF Apps نحترم خصوصيتك بالكامل. توضح هذه الصفحة كيفية تعامل تطبيق رفيق مع بياناتك وأذونات جهازك.",
+        s1h: "1. بدون حسابات، بدون إعلانات، بدون تتبع",
+        s1: ["لا يتطلب التطبيق إنشاء حساب أو تسجيل دخول.", "لا يحتوي التطبيق على أي إعلانات.", "لا يستخدم التطبيق أي أدوات تحليلات أو تتبع خارجية."],
+        s2h: "2. الموقع الجغرافي (Location)",
+        s2: "يُستخدم إذن الموقع الجغرافي عند الطلب فقط لحساب مواقيت الصلاة، واتجاه القبلة، وعرض المساجد القريبة والطقس. تُرسل الإحداثيات بشكل مؤقت عبر HTTPS إلى خدمات مثل Open-Meteo وOpenStreetMap / Nominatim / Overpass ولا تُخزّن على أي خوادم خاصة بالمطور.",
+        s3h: "3. الميكروفون (Microphone)",
+        s3: "يُستخدم إذن RECORD_AUDIO حصرياً عند ضغط المستخدم على البحث الصوتي عبر خدمة Android SpeechRecognizer. لا يقوم التطبيق بتسجيل أو تخزين أي مقاطع صوتية.",
+        s4h: "4. الإشعارات والمنبهات الدقيقة",
+        s4: "تُستخدم أذونات الإشعارات وSCHEDULE_EXACT_ALARM محلياً على جهازك فقط لتشغيل الأذان وتنبيهات الصلاة والأذكار والورد اليومي في وقتها بدقة، مع إعادة جدولتها بعد إعادة تشغيل الجهاز.",
+        s5h: "5. التواصل",
+        s5: "لأي استفسار، يمكنك زيارة موقع المطور: mmf-apps-97o.pages.dev"
+      },
+      en: {
+        name: "English", dir: "ltr",
+        title: "Privacy Policy — Rafiq",
+        meta: "Developer: MMF Apps | Package: com.mmfapps.rafiq | Last updated: December 2026",
+        intro: "MMF Apps respects your privacy. This page explains how Rafiq handles device permissions and data.",
+        s1h: "1. No Accounts, No Ads, No Tracking",
+        s1: ["No user registration or login is required.", "The app contains zero advertisements.", "No third-party analytics or tracking SDKs are used."],
+        s2h: "2. Location Permission",
+        s2: "Approximate and precise location permissions are used on demand to calculate prayer times, Qibla direction, nearby mosques, and weather. Coordinates are sent ephemerally over HTTPS to services such as Open-Meteo and OpenStreetMap/Nominatim/Overpass and are never stored on developer servers.",
+        s3h: "3. Microphone (RECORD_AUDIO)",
+        s3: "Used strictly when you tap voice search via Android's built-in SpeechRecognizer. Rafiq does not record or store audio.",
+        s4h: "4. Notifications & Exact Alarms",
+        s4: "Notification and SCHEDULE_EXACT_ALARM permissions operate locally on your device to deliver timely Adhan alerts, daily Wird, and Athkar reminders, including automatic rescheduling after reboot.",
+        s5h: "5. Contact",
+        s5: "For privacy inquiries, visit: mmf-apps-97o.pages.dev"
+      },
+      fr: {
+        name: "Français (French)", dir: "ltr",
+        title: "Politique de confidentialité — Rafiq",
+        meta: "Développeur : MMF Apps | Paquet : com.mmfapps.rafiq | Décembre 2026",
+        intro: "MMF Apps respecte votre vie privée. Cette page explique comment Rafiq utilise les autorisations de votre appareil.",
+        s1h: "1. Sans compte, sans publicité, sans suivi",
+        s1: ["Aucune inscription ni connexion requise.", "L'application ne contient aucune publicité.", "Aucun SDK d'analyse ou de suivi tiers n'est utilisé."],
+        s2h: "2. Localisation",
+        s2: "La localisation est utilisée à la demande pour calculer les heures de prière, la Qibla, les mosquées proches et la météo. Les coordonnées sont envoyées temporairement via HTTPS à Open-Meteo et OpenStreetMap/Nominatim/Overpass sans être stockées sur nos serveurs.",
+        s3h: "3. Microphone (RECORD_AUDIO)",
+        s3: "Utilisé uniquement pour la recherche vocale via Android SpeechRecognizer. Aucun audio n'est enregistré ni stocké.",
+        s4h: "4. Notifications et alarmes exactes",
+        s4: "Les notifications et SCHEDULE_EXACT_ALARM fonctionnent localement pour déclencher l'Adhan et les rappels à l'heure exacte, y compris après un redémarrage.",
+        s5h: "5. Contact",
+        s5: "Pour toute question : mmf-apps-97o.pages.dev"
+      },
+      de: {
+        name: "Deutsch (German)", dir: "ltr",
+        title: "Datenschutzerklärung — Rafiq",
+        meta: "Entwickler: MMF Apps | Paket: com.mmfapps.rafiq | Dezember 2026",
+        intro: "MMF Apps respektiert Ihre Privatsphäre. Diese Seite erklärt, wie Rafiq Berechtigungen und Daten verarbeitet.",
+        s1h: "1. Keine Konten, keine Werbung, kein Tracking",
+        s1: ["Keine Registrierung oder Anmeldung erforderlich.", "Keine Werbung in der App.", "Keine Analyse- oder Tracking-SDKs von Drittanbietern."],
+        s2h: "2. Standort",
+        s2: "Der Standort wird bei Bedarf für Gebetszeiten, Qibla, nahegelegene Moscheen und Wetter genutzt. Koordinaten werden temporär über HTTPS an Open-Meteo und OpenStreetMap/Nominatim/Overpass gesendet und nicht auf Entwicklerservern gespeichert.",
+        s3h: "3. Mikrofon (RECORD_AUDIO)",
+        s3: "Wird nur für die Sprachsuche über Android SpeechRecognizer verwendet. Es werden keine Audiodaten gespeichert.",
+        s4h: "4. Benachrichtigungen & exakte Alarme",
+        s4: "Benachrichtigungen und SCHEDULE_EXACT_ALARM arbeiten lokal für pünktliche Adhan- und Gebetserinnerungen, auch nach einem Neustart.",
+        s5h: "5. Kontakt",
+        s5: "Bei Fragen besuchen Sie: mmf-apps-97o.pages.dev"
+      },
+      es: {
+        name: "Español (Spanish)", dir: "ltr",
+        title: "Política de privacidad — Rafiq",
+        meta: "Desarrollador: MMF Apps | Paquete: com.mmfapps.rafiq | Diciembre 2026",
+        intro: "MMF Apps respeta su privacidad. Esta página explica cómo Rafiq gestiona los permisos y datos.",
+        s1h: "1. Sin cuentas, sin anuncios, sin seguimiento",
+        s1: ["No se requiere registro ni inicio de sesión.", "La aplicación no contiene anuncios.", "No utiliza SDK de análisis ni seguimiento."],
+        s2h: "2. Ubicación",
+        s2: "Se usa bajo demanda para horarios de oración, Qibla, mezquitas cercanas y clima. Las coordenadas se envían temporalmente por HTTPS a Open-Meteo y OpenStreetMap/Nominatim/Overpass y nunca se almacenan en nuestros servidores.",
+        s3h: "3. Micrófono (RECORD_AUDIO)",
+        s3: "Se utiliza solo para búsqueda por voz mediante Android SpeechRecognizer. No se graba ni almacena audio.",
+        s4h: "4. Notificaciones y alarmas exactas",
+        s4: "Las notificaciones y SCHEDULE_EXACT_ALARM funcionan localmente para alertas exactas de Adhan y recordatorios, incluso tras reiniciar.",
+        s5h: "5. Contacto",
+        s5: "Para consultas, visite: mmf-apps-97o.pages.dev"
+      },
+      tr: {
+        name: "Türkçe (Turkish)", dir: "ltr",
+        title: "Gizlilik Politikası — Rafiq",
+        meta: "Geliştirici: MMF Apps | Paket: com.mmfapps.rafiq | Aralık 2026",
+        intro: "MMF Apps gizliliğinize saygı duyar. Bu sayfa Rafiq'in izinleri ve verileri nasıl işlediğini açıklar.",
+        s1h: "1. Hesap Yok, Reklam Yok, Takip Yok",
+        s1: ["Kayıt veya giriş gerekmez.", "Uygulamada reklam bulunmaz.", "Üçüncü taraf analiz veya takip SDK'sı kullanılmaz."],
+        s2h: "2. Konum İzni",
+        s2: "Konum, namaz vakitleri, Kıble yönü, yakındaki camiler ve hava durumu için talep üzerine kullanılır. Koordinatlar HTTPS üzerinden geçici olarak Open-Meteo ve OpenStreetMap/Nominatim/Overpass servislerine gönderilir ve sunucularımızda saklanmaz.",
+        s3h: "3. Mikrofon (RECORD_AUDIO)",
+        s3: "Yalnızca Android SpeechRecognizer ile sesli arama için kullanılır. Ses kaydedilmez veya saklanmaz.",
+        s4h: "4. Bildirimler ve Tam Zamanlı Alarmlar",
+        s4: "Bildirimler ve SCHEDULE_EXACT_ALARM, yeniden başlatma sonrası dahil Ezan ve hatırlatmaların zamanında çalması için cihazınızda yerel olarak çalışır.",
+        s5h: "5. İletişim",
+        s5: "Sorularınız için: mmf-apps-97o.pages.dev"
+      },
+      id: {
+        name: "Bahasa Indonesia", dir: "ltr",
+        title: "Kebijakan Privasi — Rafiq",
+        meta: "Pengembang: MMF Apps | Paket: com.mmfapps.rafiq | Desember 2026",
+        intro: "MMF Apps menghormati privasi Anda. Halaman ini menjelaskan cara Rafiq menangani izin dan data.",
+        s1h: "1. Tanpa Akun, Tanpa Iklan, Tanpa Pelacakan",
+        s1: ["Tidak memerlukan pendaftaran atau login.", "Tidak mengandung iklan sama sekali.", "Tidak menggunakan SDK analitik atau pelacakan pihak ketiga."],
+        s2h: "2. Lokasi",
+        s2: "Lokasi digunakan sesuai permintaan untuk jadwal salat, arah kiblat, masjid terdekat, dan cuaca. Koordinat dikirim sementara melalui HTTPS ke Open-Meteo dan OpenStreetMap/Nominatim/Overpass tanpa disimpan di server kami.",
+        s3h: "3. Mikrofon (RECORD_AUDIO)",
+        s3: "Digunakan khusus untuk pencarian suara melalui Android SpeechRecognizer. Rafiq tidak merekam atau menyimpan audio.",
+        s4h: "4. Notifikasi & Alarm Tepat Waktu",
+        s4: "Notifikasi dan SCHEDULE_EXACT_ALARM berjalan secara lokal untuk pengingat azan, wird, dan zikir tepat waktu termasuk setelah ponsel dimulai ulang.",
+        s5h: "5. Kontak",
+        s5: "Pertanyaan privasi: mmf-apps-97o.pages.dev"
+      },
+      ms: {
+        name: "Bahasa Melayu", dir: "ltr",
+        title: "Dasar Privasi — Rafiq",
+        meta: "Pembangun: MMF Apps | Pakej: com.mmfapps.rafiq | Disember 2026",
+        intro: "MMF Apps menghormati privasi anda. Halaman ini menerangkan cara Rafiq mengendalikan kebenaran dan data.",
+        s1h: "1. Tanpa Akaun, Tanpa Iklan, Tanpa Penjejakan",
+        s1: ["Tiada pendaftaran atau log masuk diperlukan.", "Aplikasi tiada iklan.", "Tiada SDK analitik atau penjejakan pihak ketiga."],
+        s2h: "2. Lokasi",
+        s2: "Lokasi digunakan atas permintaan untuk waktu solat, arah kiblat, masjid berdekatan dan cuaca. Koordinat dihantar sementara melalui HTTPS ke Open-Meteo dan OpenStreetMap/Nominatim/Overpass dan tidak disimpan di pelayan kami.",
+        s3h: "3. Mikrofon (RECORD_AUDIO)",
+        s3: "Digunakan hanya untuk carian suara melalui Android SpeechRecognizer. Tiada audio dirakam atau disimpan.",
+        s4h: "4. Pemberitahuan & Penggera Tepat",
+        s4: "Pemberitahuan dan SCHEDULE_EXACT_ALARM beroperasi secara tempatan untuk peringatan azan yang tepat termasuk selepas peranti dimulakan semula.",
+        s5h: "5. Hubungi",
+        s5: "Pertanyaan lanjut: mmf-apps-97o.pages.dev"
+      },
+      ur: {
+        name: "اردو (Urdu)", dir: "rtl",
+        title: "رازداری کی پالیسی — رفیق (Rafiq)",
+        meta: "ڈویلپر: MMF Apps | پیکج: com.mmfapps.rafiq | دسمبر 2026",
+        intro: "MMF Apps آپ کی رازداری کا احترام کرتا ہے۔ یہ صفحہ وضاحت کرتا ہے کہ رفیق ایپ آپ کے ڈیٹا اور اجازتوں کو کیسے استعمال کرتی ہے۔",
+        s1h: "1. کوئی اکاؤنٹ نہیں، کوئی اشتہارات نہیں، کوئی ٹریکنگ نہیں",
+        s1: ["کسی رجسٹریشن یا لاگ ان کی ضرورت نہیں۔", "ایپ میں کوئی اشتہار نہیں ہے۔", "کوئی تھرڈ پارٹی اینالیٹکس یا ٹریکنگ SDK استعمال نہیں ہوتا۔"],
+        s2h: "2. لوکیشن (Location)",
+        s2: "نماز کے اوقات، قبلہ رخ، قریبی مساجد اور موسم کے لیے ضرورت پڑنے پر لوکیشن استعمال کی جاتی ہے۔ کوآرڈینیٹس عارضی طور پر HTTPS کے ذریعے Open-Meteo اور OpenStreetMap/Nominatim/Overpass کو بھیجے جاتے ہیں اور ہمارے سرور پر محفوظ نہیں ہوتے۔",
+        s3h: "3. مائیکروفون (RECORD_AUDIO)",
+        s3: "صرف Android SpeechRecognizer کے ذریعے صوتی تلاش کے لیے استعمال ہوتا ہے۔ کوئی آڈیو ریکارڈ یا محفوظ نہیں کیا جاتا۔",
+        s4h: "4. اطلاعات اور درست الارم",
+        s4: "اطلاعات اور SCHEDULE_EXACT_ALARM اذان اور یاد دہانیوں کے لیے آپ کے آلے پر مقامی طور پر کام کرتے ہیں۔",
+        s5h: "5. رابطہ",
+        s5: "معلومات کے لیے ملاحظہ کریں: mmf-apps-97o.pages.dev"
+      },
+      fa: {
+        name: "فارسی (Persian)", dir: "rtl",
+        title: "سیاست حفظ حریم خصوصی — رفیق (Rafiq)",
+        meta: "توسعه‌دهنده: MMF Apps | بسته: com.mmfapps.rafiq | دسامبر 2026",
+        intro: "MMF Apps به حریم خصوصی شما احترام می‌گذارد. این صفحه نحوه مدیریت مجوزها و داده‌ها در برنامه رفیق را توضیح می‌دهد.",
+        s1h: "1. بدون حساب، بدون تبلیغ، بدون ردیابی",
+        s1: ["نیازی به ثبت‌نام یا ورود نیست.", "هیچ تبلیغی در برنامه وجود ندارد.", "هیچ SDK تحلیل یا ردیابی شخص ثالثی استفاده نمی‌شود."],
+        s2h: "2. موقعیت مکانی",
+        s2: "موقعیت مکانی تنها در صورت نیاز برای اوقات شرعی، قبله، مساجد نزدیک و آب‌وهوا استفاده می‌شود. مختصات به‌صورت موقت از طریق HTTPS به Open-Meteo و OpenStreetMap/Nominatim/Overpass ارسال و در سرورهای ما ذخیره نمی‌شود.",
+        s3h: "3. میکروفون (RECORD_AUDIO)",
+        s3: "صرفاً برای جستجوی صوتی از طریق Android SpeechRecognizer استفاده می‌شود. هیچ صدایی ضبط یا ذخیره نمی‌شود.",
+        s4h: "4. اعلان‌ها و هشدارهای دقیق",
+        s4: "اعلان‌ها و SCHEDULE_EXACT_ALARM به‌صورت محلی برای پخش دقیق اذان و یادآورها حتی پس از راه‌اندازی مجدد دستگاه عمل می‌کنند.",
+        s5h: "5. تماس",
+        s5: "برای اطلاعات بیشتر: mmf-apps-97o.pages.dev"
+      },
+      bn: {
+        name: "বাংলা (Bengali)", dir: "ltr",
+        title: "গোপনীয়তা নীতি — রাফিক (Rafiq)",
+        meta: "ডেভেলপার: MMF Apps | প্যাকেজ: com.mmfapps.rafiq | ডিসেম্বর 2026",
+        intro: "MMF Apps আপনার গোপনীয়তাকে সম্মান করে। রাফিক অ্যাপ কীভাবে অনুমতি ও তথ্য ব্যবহার করে তা এখানে ব্যাখ্যা করা হয়েছে।",
+        s1h: "1. অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই, ট্র্যাকিং নেই",
+        s1: ["কোনো নিবন্ধন বা লগইনের প্রয়োজন নেই।", "অ্যাপে কোনো বিজ্ঞাপন নেই।", "কোনো তৃতীয় পক্ষের অ্যানালিটিক্স বা ট্র্যাকিং SDK নেই।"],
+        s2h: "2. লোকেশন",
+        s2: "নামাজের সময়, কিবলা, কাছাকাছি মসজিদ এবং আবহাওয়ার জন্য প্রয়োজনে লোকেশন ব্যবহৃত হয়। স্থানাঙ্ক সাময়িকভাবে HTTPS-এর মাধ্যমে Open-Meteo এবং OpenStreetMap/Nominatim/Overpass-এ পাঠানো হয় এবং আমাদের সার্ভারে সংরক্ষিত হয় না।",
+        s3h: "3. মাইক্রোফোন (RECORD_AUDIO)",
+        s3: "শুধুমাত্র Android SpeechRecognizer দিয়ে ভয়েস অনুসন্ধানের জন্য ব্যবহৃত হয়। কোনো অডিও রেকর্ড বা সংরক্ষণ করা হয় না।",
+        s4h: "4. নোটিফিকেশন ও সঠিক অ্যালার্ম",
+        s4: "আজান ও রিমাইন্ডারের জন্য নোটিফিকেশন ও SCHEDULE_EXACT_ALARM ডিভাইসে স্থানীয়ভাবে কাজ করে।",
+        s5h: "5. যোগাযোগ",
+        s5: "আরও তথ্যের জন্য: mmf-apps-97o.pages.dev"
+      },
+      hi: {
+        name: "हिन्दी (Hindi)", dir: "ltr",
+        title: "गोपनीयता नीति — रफ़ीक़ (Rafiq)",
+        meta: "डेवलपर: MMF Apps | पैकेज: com.mmfapps.rafiq | दिसंबर 2026",
+        intro: "MMF Apps आपकी गोपनीयता का सम्मान करता है। यह पृष्ठ बताता है कि Rafiq अनुमतियों और डेटा का उपयोग कैसे करता है।",
+        s1h: "1. कोई खाता नहीं, कोई विज्ञापन नहीं, कोई ट्रैकिंग नहीं",
+        s1: ["पंजीकरण या लॉगिन आवश्यक नहीं है।", "ऐप में कोई विज्ञापन नहीं है।", "कोई थर्ड-पार्टी एनालिटिक्स या ट्रैकिंग SDK उपयोग नहीं किया जाता।"],
+        s2h: "2. लोकेशन",
+        s2: "नमाज़ के समय, क़िबला, पास की मस्जिदों और मौसम के लिए आवश्यकतानुसार लोकेशन का उपयोग किया जाता है। निर्देशांक HTTPS द्वारा अस्थायी रूप से Open-Meteo और OpenStreetMap/Nominatim/Overpass को भेजे जाते हैं और हमारे सर्वर पर संग्रहीत नहीं होते।",
+        s3h: "3. माइक्रोफ़ोन (RECORD_AUDIO)",
+        s3: "केवल Android SpeechRecognizer द्वारा वॉइस खोज के लिए उपयोग किया जाता है। कोई ऑडियो रिकॉर्ड या सेव नहीं होता।",
+        s4h: "4. सूचनाएँ और सटीक अलार्म",
+        s4: "सूचनाएँ और SCHEDULE_EXACT_ALARM अज़ान व रिमाइंडर के लिए डिवाइस पर स्थानीय रूप से काम करते हैं।",
+        s5h: "5. संपर्क",
+        s5: "पूछताछ के लिए: mmf-apps-97o.pages.dev"
+      },
+      ru: {
+        name: "Русский (Russian)", dir: "ltr",
+        title: "Политика конфиденциальности — Rafiq",
+        meta: "Разработчик: MMF Apps | Пакет: com.mmfapps.rafiq | Декабрь 2026",
+        intro: "MMF Apps уважает вашу конфиденциальность. На этой странице описано, как Rafiq обрабатывает разрешения и данные.",
+        s1h: "1. Без аккаунтов, рекламы и отслеживания",
+        s1: ["Регистрация и вход не требуются.", "В приложении нет рекламы.", "Сторонние SDK аналитики и отслеживания не используются."],
+        s2h: "2. Геолокация",
+        s2: "Используется по запросу для времени молитв, киблы, ближайших мечетей и погоды. Координаты временно передаются по HTTPS в Open-Meteo и OpenStreetMap/Nominatim/Overpass и не хранятся на серверах разработчика.",
+        s3h: "3. Микрофон (RECORD_AUDIO)",
+        s3: "Используется только для голосового поиска через Android SpeechRecognizer. Аудио не записывается и не сохраняется.",
+        s4h: "4. Уведомления и точные будильники",
+        s4: "Уведомления и SCHEDULE_EXACT_ALARM работают локально на устройстве для своевременного азана и напоминаний, включая восстановление после перезагрузки.",
+        s5h: "5. Контакты",
+        s5: "По вопросам конфиденциальности: mmf-apps-97o.pages.dev"
+      },
+      it: {
+        name: "Italiano (Italian)", dir: "ltr",
+        title: "Informativa sulla privacy — Rafiq",
+        meta: "Sviluppatore: MMF Apps | Pacchetto: com.mmfapps.rafiq | Dicembre 2026",
+        intro: "MMF Apps rispetta la tua privacy. Questa pagina spiega come Rafiq gestisce permessi e dati.",
+        s1h: "1. Nessun account, nessuna pubblicità, nessun tracciamento",
+        s1: ["Non è richiesta registrazione o accesso.", "L'app non contiene pubblicità.", "Nessun SDK di analisi o tracciamento di terze parti."],
+        s2h: "2. Posizione",
+        s2: "Utilizzata su richiesta per orari di preghiera, Qibla, moschee vicine e meteo. Le coordinate sono inviate temporaneamente via HTTPS a Open-Meteo e OpenStreetMap/Nominatim/Overpass senza essere salvate sui nostri server.",
+        s3h: "3. Microfono (RECORD_AUDIO)",
+        s3: "Usato solo per la ricerca vocale tramite Android SpeechRecognizer. Nessun audio viene registrato o memorizzato.",
+        s4h: "4. Notifiche e sveglie esatte",
+        s4: "Le notifiche e SCHEDULE_EXACT_ALARM operano localmente per avvisi Adhan puntuali, anche dopo il riavvio.",
+        s5h: "5. Contatti",
+        s5: "Per informazioni: mmf-apps-97o.pages.dev"
+      },
+      pt: {
+        name: "Português (Portuguese)", dir: "ltr",
+        title: "Política de Privacidade — Rafiq",
+        meta: "Desenvolvedor: MMF Apps | Pacote: com.mmfapps.rafiq | Dezembro de 2026",
+        intro: "A MMF Apps respeita sua privacidade. Esta página explica como o Rafiq lida com permissões e dados.",
+        s1h: "1. Sem contas, sem anúncios, sem rastreamento",
+        s1: ["Não é necessário cadastro ou login.", "O aplicativo não contém anúncios.", "Nenhum SDK de análise ou rastreamento de terceiros."],
+        s2h: "2. Localização",
+        s2: "Usada sob demanda para horários de oração, Qibla, mesquitas próximas e clima. As coordenadas são enviadas temporariamente via HTTPS para Open-Meteo e OpenStreetMap/Nominatim/Overpass e nunca são armazenadas em nossos servidores.",
+        s3h: "3. Microfone (RECORD_AUDIO)",
+        s3: "Usado apenas para pesquisa por voz via Android SpeechRecognizer. Nenhum áudio é gravado ou armazenado.",
+        s4h: "4. Notificações e alarmes exatos",
+        s4: "Notificações e SCHEDULE_EXACT_ALARM funcionam localmente para alertas exatos do Adhan, mesmo após reiniciar.",
+        s5h: "5. Contato",
+        s5: "Para dúvidas: mmf-apps-97o.pages.dev"
+      },
+      nl: {
+        name: "Nederlands (Dutch)", dir: "ltr",
+        title: "Privacybeleid — Rafiq",
+        meta: "Ontwikkelaar: MMF Apps | Pakket: com.mmfapps.rafiq | December 2026",
+        intro: "MMF Apps respecteert uw privacy. Deze pagina legt uit hoe Rafiq omgaat met machtigingen en gegevens.",
+        s1h: "1. Geen accounts, geen advertenties, geen tracking",
+        s1: ["Geen registratie of inloggen vereist.", "De app bevat geen advertenties.", "Geen analyse- of tracking-SDK's van derden."],
+        s2h: "2. Locatie",
+        s2: "Op verzoek gebruikt voor gebedstijden, Qibla, nabijgelegen moskeeën en weer. Coördinaten worden tijdelijk via HTTPS verzonden naar Open-Meteo en OpenStreetMap/Nominatim/Overpass en niet opgeslagen op onze servers.",
+        s3h: "3. Microfoon (RECORD_AUDIO)",
+        s3: "Uitsluitend gebruikt voor spraakgestuurd zoeken via Android SpeechRecognizer. Er wordt geen audio opgeslagen.",
+        s4h: "4. Meldingen & exacte alarmen",
+        s4: "Meldingen en SCHEDULE_EXACT_ALARM werken lokaal voor tijdige Adhan-herinneringen, ook na een herstart.",
+        s5h: "5. Contact",
+        s5: "Voor vragen: mmf-apps-97o.pages.dev"
+      },
+      pl: {
+        name: "Polski (Polish)", dir: "ltr",
+        title: "Polityka prywatności — Rafiq",
+        meta: "Deweloper: MMF Apps | Pakiet: com.mmfapps.rafiq | Grudzień 2026",
+        intro: "MMF Apps szanuje Twoją prywatność. Na tej stronie wyjaśniamy, jak Rafiq obsługuje uprawnienia i dane.",
+        s1h: "1. Brak kont, reklam i śledzenia",
+        s1: ["Rejestracja i logowanie nie są wymagane.", "Aplikacja nie zawiera reklam.", "Brak zewnętrznych pakietów SDK do analityki i śledzenia."],
+        s2h: "2. Lokalizacja",
+        s2: "Używana na żądanie do obliczania czasu modlitw, kierunku Qibla, pobliskich meczetów i pogody. Współrzędne są przesyłane tymczasowo przez HTTPS do Open-Meteo i OpenStreetMap/Nominatim/Overpass i nie są przechowywane na naszych serwerach.",
+        s3h: "3. Mikrofon (RECORD_AUDIO)",
+        s3: "Używany wyłącznie do wyszukiwania głosowego przez Android SpeechRecognizer. Żaden dźwięk nie jest nagrywany ani zapisywany.",
+        s4h: "4. Powiadomienia i dokładne alarmy",
+        s4: "Powiadomienia i SCHEDULE_EXACT_ALARM działają lokalnie dla terminowych przypomnień o adhan, także po ponownym uruchomieniu.",
+        s5h: "5. Kontakt",
+        s5: "Pytania prosimy kierować na: mmf-apps-97o.pages.dev"
+      },
+      sv: {
+        name: "Svenska (Swedish)", dir: "ltr",
+        title: "Integritetspolicy — Rafiq",
+        meta: "Utvecklare: MMF Apps | Paket: com.mmfapps.rafiq | December 2026",
+        intro: "MMF Apps respekterar din integritet. Den här sidan förklarar hur Rafiq hanterar behörigheter och data.",
+        s1h: "1. Inga konton, inga annonser, ingen spårning",
+        s1: ["Ingen registrering eller inloggning krävs.", "Appen innehåller inga annonser.", "Inga analys- eller spårnings-SDK:er från tredje part."],
+        s2h: "2. Plats",
+        s2: "Används på begäran för bönetider, Qibla, närliggande moskéer och väder. Koordinater skickas tillfälligt via HTTPS till Open-Meteo och OpenStreetMap/Nominatim/Overpass och lagras aldrig på våra servrar.",
+        s3h: "3. Mikrofon (RECORD_AUDIO)",
+        s3: "Används endast för röstsökning via Android SpeechRecognizer. Inget ljud spelas in eller lagras.",
+        s4h: "4. Aviseringar & exakta alarm",
+        s4: "Aviseringar och SCHEDULE_EXACT_ALARM fungerar lokalt för exakta bönepåminnelser, även efter omstart.",
+        s5h: "5. Kontakt",
+        s5: "För frågor, besök: mmf-apps-97o.pages.dev"
+      },
+      sw: {
+        name: "Kiswahili (Swahili)", dir: "ltr",
+        title: "Sera ya Faragha — Rafiq",
+        meta: "Msanidi: MMF Apps | Kifurushi: com.mmfapps.rafiq | Desemba 2026",
+        intro: "MMF Apps inaheshimu faragha yako. Ukurasa huu unaeleza jinsi Rafiq inavyoshughulikia ruhusa na data.",
+        s1h: "1. Hakuna Akaunti, Hakuna Matangazo, Hakuna Ufuatiliaji",
+        s1: ["Hakuna usajili au kuingia kunakohitajika.", "Programu haina matangazo.", "Hakuna SDK za uchambuzi au ufuatiliaji wa wahusika wengine."],
+        s2h: "2. Mahali (Location)",
+        s2: "Inatumika unapohitajika kwa nyakati za swala, Qibla, misikiti ya karibu na hali ya hewa. Viwianishi hutumwa kwa muda kupitia HTTPS kwa Open-Meteo na OpenStreetMap/Nominatim/Overpass na havihifadhiwi kwenye seva zetu.",
+        s3h: "3. Maikrofoni (RECORD_AUDIO)",
+        s3: "Inatumika tu kwa utafutaji wa sauti kupitia Android SpeechRecognizer. Hakuna sauti inayorekodiwa au kuhifadhiwa.",
+        s4h: "4. Arifa na Kengele Sahihi",
+        s4: "Arifa na SCHEDULE_EXACT_ALARM hufanya kazi ndani ya kifaa chako kwa vikumbusho sahihi vya adhana.",
+        s5h: "5. Mawasiliano",
+        s5: "Kwa maswali: mmf-apps-97o.pages.dev"
+      },
+      uz: {
+        name: "Oʻzbek (Uzbek)", dir: "ltr",
+        title: "Maxfiylik siyosati — Rafiq",
+        meta: "Ishlab chiquvchi: MMF Apps | Paket: com.mmfapps.rafiq | Dekabr 2026",
+        intro: "MMF Apps sizning maxfiyligingizni hurmat qiladi. Ushbu sahifa Rafiq ruxsatlar va ma'lumotlardan qanday foydalanishini tushuntiradi.",
+        s1h: "1. Hisob yo'q, reklama yo'q, kuzatuv yo'q",
+        s1: ["Ro'yxatdan o'tish yoki kirish talab qilinmaydi.", "Ilovada reklama mavjud emas.", "Uchinchi tomon tahlil yoki kuzatuv SDKlari ishlatilmaydi."],
+        s2h: "2. Joylashuv",
+        s2: "Namoz vaqtlari, Qibla, yaqin masjidlar va ob-havo uchun so'rov bo'yicha ishlatiladi. Koordinatalar HTTPS orqali vaqtincha Open-Meteo va OpenStreetMap/Nominatim/Overpass xizmatlariga yuboriladi va serverlarimizda saqlanmaydi.",
+        s3h: "3. Mikrofon (RECORD_AUDIO)",
+        s3: "Faqat Android SpeechRecognizer orqali ovozli qidiruv uchun ishlatiladi. Hech qanday ovoz yozib olinmaydi.",
+        s4h: "4. Bildirishnomalar va aniq uyg'otkichlar",
+        s4: "Bildirishnomalar va SCHEDULE_EXACT_ALARM azon va eslatmalar uchun qurilmada mahalliy ishlaydi.",
+        s5h: "5. Aloqa",
+        s5: "Savollar uchun: mmf-apps-97o.pages.dev"
+      },
+      zh: {
+        name: "中文 (Chinese)", dir: "ltr",
+        title: "隐私政策 — Rafiq",
+        meta: "开发者：MMF Apps | 包名：com.mmfapps.rafiq | 2026年12月",
+        intro: "MMF Apps 尊重您的隐私。本页面说明 Rafiq 如何处理设备权限与数据。",
+        s1h: "1. 无账号、无广告、无追踪",
+        s1: ["无需注册或登录。", "应用内不包含任何广告。", "不使用任何第三方分析或追踪 SDK。"],
+        s2h: "2. 位置权限",
+        s2: "仅在需要时用于计算礼拜时间、朝拜方向、附近清真寺和天气。坐标仅通过 HTTPS 临时发送至 Open-Meteo 和 OpenStreetMap/Nominatim/Overpass，不会存储在开发者服务器上。",
+        s3h: "3. 麦克风 (RECORD_AUDIO)",
+        s3: "仅在您点击语音搜索时通过 Android SpeechRecognizer 使用。Rafiq 不会录制或存储音频。",
+        s4h: "4. 通知与精确闹钟",
+        s4: "通知和 SCHEDULE_EXACT_ALARM 仅在本地运行，用于准时提醒宣礼与日常功课，包括设备重启后重新安排。",
+        s5h: "5. 联系方式",
+        s5: "如有疑问，请访问：mmf-apps-97o.pages.dev"
+      },
+      ja: {
+        name: "日本語 (Japanese)", dir: "ltr",
+        title: "プライバシーポリシー — Rafiq",
+        meta: "開発者：MMF Apps | パッケージ：com.mmfapps.rafiq | 2026年12月",
+        intro: "MMF Apps はお客様のプライバシーを尊重します。このページでは Rafiq が権限とデータをどのように扱うか説明します。",
+        s1h: "1. アカウント不要・広告なし・追跡なし",
+        s1: ["登録やログインは不要です。", "アプリ内に広告は一切ありません。", "第三者の分析・追跡 SDK は使用していません。"],
+        s2h: "2. 位置情報",
+        s2: "礼拝時間、キブラの方角、近くのモスク、天気の取得のために必要時のみ使用します。座標は HTTPS 経由で Open-Meteo や OpenStreetMap/Nominatim/Overpass に一時送信され、開発者サーバーには保存されません。",
+        s3h: "3. マイク (RECORD_AUDIO)",
+        s3: "Android SpeechRecognizer による音声検索時のみ使用します。音声の録音・保存は行いません。",
+        s4h: "4. 通知と正確なアラーム",
+        s4: "通知と SCHEDULE_EXACT_ALARM は、再起動後を含めアザーンやリマインダーを正確に知らせるため端末内でローカルに動作します。",
+        s5h: "5. お問い合わせ",
+        s5: "お問い合わせ先：mmf-apps-97o.pages.dev"
+      }
+    };
+
+    const select = document.getElementById("langSelect");
+    const content = document.getElementById("content");
+
+    Object.entries(DATA).forEach(([code, item]) => {
+      const opt = document.createElement("option");
+      opt.value = code;
+      opt.textContent = item.name;
+      select.appendChild(opt);
+    });
+
+    function render(code) {
+      const d = DATA[code] || DATA.ar;
+      document.documentElement.lang = code;
+      document.documentElement.dir = d.dir;
+      document.title = d.title;
+      content.innerHTML = `
+        <h1>${d.title}</h1>
+        <p class="meta">${d.meta}</p>
+        <p>${d.intro}</p>
+        <h2>${d.s1h}</h2>
+        <ul>${d.s1.map(i => `<li>${i}</li>`).join("")}</ul>
+        <h2>${d.s2h}</h2>
+        <p>${d.s2}</p>
+        <h2>${d.s3h}</h2>
+        <p>${d.s3}</p>
+        <h2>${d.s4h}</h2>
+        <p>${d.s4}</p>
+        <h2>${d.s5h}</h2>
+        <p>${d.s5}</p>
+      `;
+    }
+
+    select.addEventListener("change", (e) => render(e.target.value));
+
+    const browserLang = (navigator.language || "ar").slice(0, 2).toLowerCase();
+    const initial = DATA[browserLang] ? browserLang : "ar";
+    select.value = initial;
+    render(initial);
+  </script>
 </body>
 </html>
